@@ -4,4 +4,11 @@ import { PowerService } from '../power/power.service';
 @Injectable()
 export class CpuService {
   constructor(private powerService: PowerService) {}
+
+  compute(a: number, b: number): number {
+    console.log('Drawing power from the power supply...');
+    this.powerService.supplyPower(50);
+
+    return a + b;
+  }
 }
