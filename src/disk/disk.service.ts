@@ -5,10 +5,10 @@ import { PowerService } from '../power/power.service';
 export class DiskService {
   constructor(private powerService: PowerService) {}
 
-  getData(): void {
+  getData(): string {
     console.log('Drawing power from the power supply...');
     this.powerService.supplyPower(20);
 
-    console.log('Reading data from the disk...');
+    return 'Data from disk';
   }
 }
